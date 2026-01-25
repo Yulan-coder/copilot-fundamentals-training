@@ -1,0 +1,11 @@
+Rank,Status,Path,Hits
+1,302,/api/v1/orders,13
+2,321,/reports/summary,13
+3,321,/api/v1/products,11
+4,301,/login,11
+5,301,/admin,11
+6,404,/admin,11
+7,201,/admin,11
+8,404,/login,11
+9,404,/logout,11
+10,503,/api/v1/orders,11
